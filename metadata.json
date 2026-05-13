@@ -1,0 +1,6 @@
+{
+  "name": "Moliya AI",
+  "description": "Premium darajadagi AI-ga asoslangan moliyaviy boshqaruv platformasi. Xarajatlarni tahlil qilish, aqlli maslahatlar va futuristik dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI Expense Tracking", "Financial Analytics", "AI Assistant"]
+}
